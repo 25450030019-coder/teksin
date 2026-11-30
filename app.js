@@ -191,14 +191,21 @@ function bindEvents(){
  var REC=null,QPH=q.placeholder;
  function micState(on){var m=$("mic");m.classList.toggle("rec",on);m.setAttribute("aria-pressed",on?"true":"false");
   m.setAttribute("aria-label",on?"Dinlemeyi durdur":"Sesle söyle");q.placeholder=on?"Dinleniyor…":QPH}
- $("mic").onclick=function(){if(REC){REC.stop();return}
+ $("mic").onclick=function(){if(REC){var rr=REC;say("");try{rr.stop()}catch(x){}if(rr.onend)rr.onend();return}
   say("");if(!SR){say("Bu tarayıcıda sesli komut desteklenmiyor.");return}
-  try{var r=new SR();r.lang="tr-TR";r.interimResults=true;r.maxAlternatives=1;
+  try{var r=new SR(),done=false,silT=null,noT=null;r.lang="tr-TR";r.interimResults=true;r.maxAlternatives=1;
+   /* Sessizlikte kendiliginden kapan: konusma bittikten 1,5 sn sonra ya da hic ses yoksa 8 sn sonra */
+   var clear=function(){clearTimeout(silT);clearTimeout(noT)};
+   var finish=function(){if(done)return;done=true;clear();if(REC===r)REC=null;micState(false);
+    if(q.value.trim()){say("");run("auto")}else if(msg.textContent==="Dinleniyor…")say("Ses alınamadı, tekrar dene.")};
    r.onresult=function(e){var t="",fin=false;for(var i=0;i<e.results.length;i++){t+=e.results[i][0].transcript;if(e.results[i].isFinal)fin=true}
-    q.value=t;if(fin){REC=null;micState(false);r.stop();run("auto")}};
-   r.onerror=function(e){if(e.error==="aborted")return;say((e.error==="not-allowed"||e.error==="service-not-allowed")?"Mikrofon izni verilmedi.":"Ses alınamadı, tekrar dene.")};
-   r.onend=function(){if(REC===r){REC=null;micState(false);if(msg.textContent==="Dinleniyor…")say("")}};
-   REC=r;closeQ();q.value="";micState(true);say("Dinleniyor…");r.start()}
+    q.value=t;clear();if(fin){try{r.stop()}catch(x){}finish()}else silT=setTimeout(function(){try{r.stop()}catch(x){}finish()},1500)};
+   r.onerror=function(e){if(e.error==="aborted")return;clear();done=true;if(REC===r)REC=null;micState(false);
+    say((e.error==="not-allowed"||e.error==="service-not-allowed")?"Mikrofon izni verilmedi.":"Ses alınamadı, tekrar dene.")};
+   r.onend=function(){finish()};
+   REC=r;closeQ();q.value="";micState(true);say("Dinleniyor…");
+   noT=setTimeout(function(){if(!q.value.trim()){try{r.stop()}catch(x){}finish()}},8000);
+   r.start()}
   catch(x){REC=null;micState(false);say("Sesli komut başlatılamadı.")}};
 }
 
