@@ -2,21 +2,21 @@
  "_not": "Hat adlari ve guzergahtaki ana duraklar kullanicinin verdigi gercek listeden. Koordinatlar OpenStreetMap aramasindan (yaklasik); ara duraklar ve gercek yol geometrisi yok. Durak no: 52097, 50105, 50080 gercek; 50611, 50359 OSM durak adindan; digerleri bos. Sefer sureleri ve 'Sefer yok' isareti ornektir.",
  "stops": {
   "mesot": {
-   "n": "MEÅOT",
+   "n": "MEŞOT",
    "ll": [
     36.8527,
     34.58894
    ]
   },
   "carsi": {
-   "n": "Ã‡ARÅI",
+   "n": "ÇARŞI",
    "ll": [
     36.7986,
     34.63077
    ]
   },
   "karacailyas": {
-   "n": "KARACA Ä°LYAS BAÅLANGIÃ‡",
+   "n": "KARACA İLYAS BAŞLANGIÇ",
    "ll": [
     36.83864,
     34.69624
@@ -30,49 +30,49 @@
    ]
   },
   "tecekampus": {
-   "n": "TECE KAMPÃœS",
+   "n": "TECE KAMPÜS",
    "ll": [
     36.68533,
     34.44339
    ]
   },
   "unihast": {
-   "n": "ÃœNÄ°VERSÄ°TE HASTANESÄ°",
+   "n": "ÜNİVERSİTE HASTANESİ",
    "ll": [
     36.78534,
     34.53641
    ]
   },
   "kocavilayet": {
-   "n": "KOCAVÄ°LAYET",
+   "n": "KOCAVİLAYET",
    "ll": [
     36.81882,
     34.55662
    ]
   },
   "sehirh": {
-   "n": "ÅEHÄ°R HASTANESÄ°",
+   "n": "ŞEHİR HASTANESİ",
    "ll": [
     36.85535,
     34.60846
    ]
   },
   "arpacsakarlar": {
-   "n": "ARPAÃ‡SAKARLAR",
+   "n": "ARPAÇSAKARLAR",
    "ll": [
     36.86098,
     34.6293
    ]
   },
   "yesilcimen": {
-   "n": "YEÅÄ°LÃ‡Ä°MEN",
+   "n": "YEŞİLÇİMEN",
    "ll": [
     36.84178,
     34.67201
    ]
   },
   "tirmil": {
-   "n": "Ã–ZGÃœRLÃœK (TIRMIL)",
+   "n": "ÖZGÜRLÜK (TIRMIL)",
    "ll": [
     36.83775,
     34.68838
@@ -86,35 +86,35 @@
    ]
   },
   "cavuslu": {
-   "n": "Ã‡AVUÅLU",
+   "n": "ÇAVUŞLU",
    "ll": [
     36.84007,
     34.60105
    ]
   },
   "guneykent": {
-   "n": "GÃœNEYKENT POSTANESÄ°",
+   "n": "GÜNEYKENT POSTANESİ",
    "ll": [
     36.83762,
     34.62805
    ]
   },
   "arpac": {
-   "n": "ARPAÃ‡BAHÅÄ°Å",
+   "n": "ARPAÇBAHŞİŞ",
    "ll": [
     36.65045,
     34.34011
    ]
   },
   "vipol": {
-   "n": "VÄ°POL",
+   "n": "VİPOL",
    "ll": [
     36.76254,
     34.54953
    ]
   },
   "baglarbasi": {
-   "n": "BAÄLARBAÅI",
+   "n": "BAĞLARBAŞI",
    "ll": [
     36.91533,
     34.82069
@@ -128,21 +128,21 @@
    ]
   },
   "cagdaskent": {
-   "n": "Ã‡AÄDAÅKENT",
+   "n": "ÇAĞDAŞKENT",
    "ll": [
     36.83566,
     34.61336
    ]
   },
   "soli": {
-   "n": "SOLÄ°",
+   "n": "SOLİ",
    "ll": [
     36.74287,
     34.53937
    ]
   },
   "mezitli": {
-   "n": "ESKÄ° MEZÄ°TLÄ°",
+   "n": "ESKİ MEZİTLİ",
    "ll": [
     36.76036,
     34.54006
@@ -156,42 +156,42 @@
    ]
   },
   "makineikmal": {
-   "n": "MAKÄ°NE Ä°KMAL",
+   "n": "MAKİNE İKMAL",
    "ll": [
     36.81335,
     34.64257
    ]
   },
   "viransehir": {
-   "n": "VÄ°RANÅEHÄ°R",
+   "n": "VİRANŞEHİR",
    "ll": [
     36.74627,
     34.53724
    ]
   },
   "yenihal": {
-   "n": "YENÄ° HAL",
+   "n": "YENİ HAL",
    "ll": [
     36.82955,
     34.65857
    ]
   },
   "ciftciler": {
-   "n": "Ã‡Ä°FTÃ‡Ä°LER",
+   "n": "ÇİFTÇİLER",
    "ll": [
     36.83657,
     34.63752
    ]
   },
   "kalkavan": {
-   "n": "YUSUF KALKAVAN ANADOLU LÄ°SESÄ°",
+   "n": "YUSUF KALKAVAN ANADOLU LİSESİ",
    "ll": [
     36.77082,
     34.49211
    ]
   },
   "eskiotogar": {
-   "n": "ESKÄ° OTOGAR",
+   "n": "ESKİ OTOGAR",
    "c": "50359",
    "ll": [
     36.80566,
@@ -199,14 +199,14 @@
    ]
   },
   "caymah": {
-   "n": "Ã‡AY MAHALLESÄ°",
+   "n": "ÇAY MAHALLESİ",
    "ll": [
     36.83518,
     34.69703
    ]
   },
   "sahindis": {
-   "n": "ÅAHÄ°N DÄ°Å",
+   "n": "ŞAHİN DİŞ",
    "ll": [
     36.81377,
     34.61849
@@ -227,28 +227,28 @@
    ]
   },
   "istasyon": {
-   "n": "Ä°STASYON",
+   "n": "İSTASYON",
    "ll": [
     36.80319,
     34.63384
    ]
   },
   "siteler": {
-   "n": "SÄ°TELER",
+   "n": "SİTELER",
    "ll": [
     36.82628,
     34.62498
    ]
   },
   "tasbina": {
-   "n": "TAÅ BÄ°NA",
+   "n": "TAŞ BİNA",
    "ll": [
     36.7953,
     34.62746
    ]
   },
   "esenbaglar": {
-   "n": "ESENBAÄLAR",
+   "n": "ESENBAĞLAR",
    "ll": [
     36.74536,
     34.48263
@@ -269,28 +269,28 @@
    ]
   },
   "demirhisar": {
-   "n": "DEMÄ°RHÄ°SAR",
+   "n": "DEMİRHİSAR",
    "ll": [
     36.88359,
     34.6928
    ]
   },
   "esenli": {
-   "n": "ESENLÄ°",
+   "n": "ESENLİ",
    "ll": [
     36.94036,
     34.64692
    ]
   },
   "hebilli": {
-   "n": "HEBÄ°LLÄ° (DÄ°KÄ°LÄ°TAÅ)",
+   "n": "HEBİLLİ (DİKİLİTAŞ)",
    "ll": [
     36.9185,
     34.66242
    ]
   },
   "meydan": {
-   "n": "MEYDAN DURAÄI",
+   "n": "MEYDAN DURAĞI",
    "c": "50611",
    "ll": [
     37.02703,
@@ -298,7 +298,7 @@
    ]
   },
   "cinarlicesme": {
-   "n": "Ã‡INARLI Ã‡EÅME",
+   "n": "ÇINARLI ÇEŞME",
    "ll": [
     36.99695,
     34.57312
@@ -319,21 +319,21 @@
    ]
   },
   "kayrakkesli": {
-   "n": "KAYRAKKEÅLÄ°",
+   "n": "KAYRAKKEŞLİ",
    "ll": [
     36.93169,
     34.48772
    ]
   },
   "bozon": {
-   "n": "BOZÃ–N",
+   "n": "BOZÖN",
    "ll": [
     36.80537,
     34.49817
    ]
   },
   "turunclu": {
-   "n": "TURUNÃ‡LU SON DURAK",
+   "n": "TURUNÇLU SON DURAK",
    "ll": [
     36.8284,
     34.46771
@@ -347,14 +347,14 @@
    ]
   },
   "doglu": {
-   "n": "DOÄLU",
+   "n": "DOĞLU",
    "ll": [
     36.74687,
     34.42129
    ]
   },
   "erdemli": {
-   "n": "ERDEMLÄ°",
+   "n": "ERDEMLİ",
    "ll": [
     36.60865,
     34.31132
@@ -368,7 +368,7 @@
    ]
   },
   "arslankoy": {
-   "n": "ARSLANKÃ–Y",
+   "n": "ARSLANKÖY",
    "ll": [
     37.01964,
     34.29159
@@ -382,35 +382,35 @@
    ]
   },
   "yesilova": {
-   "n": "YEÅÄ°LOVA",
+   "n": "YEŞİLOVA",
    "ll": [
     36.90185,
     34.62967
    ]
   },
   "caglarca": {
-   "n": "Ã‡AÄLARCA",
+   "n": "ÇAĞLARCA",
    "ll": [
     37.00513,
     34.44529
    ]
   },
   "demirisik": {
-   "n": "DEMÄ°RIÅIK",
+   "n": "DEMİRIŞIK",
    "ll": [
     36.95321,
     34.41974
    ]
   },
   "kisecik": {
-   "n": "KÄ°SECÄ°K MEYDAN",
+   "n": "KİSECİK MEYDAN",
    "ll": [
     37.09957,
     34.63361
    ]
   },
   "kizkalesi": {
-   "n": "KIZKALESÄ°",
+   "n": "KIZKALESİ",
    "ll": [
     36.45678,
     34.14845
@@ -424,14 +424,14 @@
    ]
   },
   "silifke": {
-   "n": "SÄ°LÄ°FKE",
+   "n": "SİLİFKE",
    "ll": [
     36.37645,
     33.92571
    ]
   },
   "tasucu": {
-   "n": "TAÅUCU Ä°SKELE",
+   "n": "TAŞUCU İSKELE",
    "c": "52097",
    "ll": [
     36.31172,
@@ -439,21 +439,21 @@
    ]
   },
   "soguksu": {
-   "n": "SOÄUKSU CAMÄ°Ä°",
+   "n": "SOĞUKSU CAMİİ",
    "ll": [
     36.13346,
     33.28666
    ]
   },
   "silifkeotogar": {
-   "n": "SÄ°LÄ°FKE OTOGAR",
+   "n": "SİLİFKE OTOGAR",
    "ll": [
     36.37518,
     33.93527
    ]
   },
   "ciftepinar": {
-   "n": "Ã‡Ä°FTEPINAR",
+   "n": "ÇİFTEPINAR",
    "ll": [
     36.71261,
     34.34942
@@ -467,14 +467,14 @@
    ]
   },
   "cesmeli": {
-   "n": "Ã‡EÅMELÄ°",
+   "n": "ÇEŞMELİ",
    "ll": [
     36.68513,
     34.42072
    ]
   },
   "akgedik": {
-   "n": "AKGEDÄ°K",
+   "n": "AKGEDİK",
    "ll": [
     36.95805,
     34.90922
@@ -488,14 +488,14 @@
    ]
   },
   "kayadibi": {
-   "n": "KAYADÄ°BÄ°",
+   "n": "KAYADİBİ",
    "ll": [
     37.01291,
     34.90473
    ]
   },
   "saglikli": {
-   "n": "SAÄLIKLI",
+   "n": "SAĞLIKLI",
    "ll": [
     37.03328,
     34.90837
@@ -509,14 +509,14 @@
    ]
   },
   "yenice": {
-   "n": "YENÄ°CE",
+   "n": "YENİCE",
    "ll": [
     36.97478,
     35.05541
    ]
   },
   "gunyurdu": {
-   "n": "GÃœNYURDU",
+   "n": "GÜNYURDU",
    "ll": [
     36.99849,
     35.09793
@@ -530,7 +530,7 @@
    ]
   },
   "alakopru": {
-   "n": "ALAKÃ–PRÃœ",
+   "n": "ALAKÖPRÜ",
    "ll": [
     36.17507,
     32.89475
@@ -544,14 +544,14 @@
    ]
   },
   "tarsusuni": {
-   "n": "TARSUS ÃœNÄ°VERSÄ°TESÄ°",
+   "n": "TARSUS ÜNİVERSİTESİ",
    "ll": [
     36.95309,
     34.84896
    ]
   },
   "ihsaniye": {
-   "n": "Ä°HSANÄ°YE",
+   "n": "İHSANİYE",
    "ll": [
     36.92003,
     34.76471
@@ -565,7 +565,7 @@
    ]
   },
   "cemcem": {
-   "n": "CEMCEM DURAÄI",
+   "n": "CEMCEM DURAĞI",
    "c": "50105",
    "ll": [
     36.7,
@@ -573,7 +573,7 @@
    ]
   },
   "tasucu2": {
-   "n": "TAÅUCU Ã‡ARÅI",
+   "n": "TAŞUCU ÇARŞI",
    "c": "50080",
    "ll": [
     36.3212,
@@ -583,7 +583,7 @@
  },
  "lines": {
   "0M": {
-   "label": "0M - Ã‡arÅŸÄ± / Karaca Ä°lyas BaÅŸlangÄ±Ã§ â€“ Tece / Tece KampÃ¼s",
+   "label": "0M - Çarşı / Karaca İlyas Başlangıç – Tece / Tece Kampüs",
    "s": [
     "karacailyas",
     "carsi",
@@ -592,7 +592,7 @@
    ]
   },
   "11M": {
-   "label": "11M - MEÅOT â€“ Ã‡arÅŸÄ± â€“ Ãœniversite â€“ AMATEM â€“ Kocavilayet",
+   "label": "11M - MEŞOT – Çarşı – Üniversite – AMATEM – Kocavilayet",
    "s": [
     "mesot",
     "carsi",
@@ -601,7 +601,7 @@
    ]
   },
   "12M": {
-   "label": "12M - MEÅOT â€“ Åehir Hastanesi â€“ Ã‡arÅŸÄ± â€“ Afet â€“ AMATEM â€“ Kocavilayet",
+   "label": "12M - MEŞOT – Şehir Hastanesi – Çarşı – Afet – AMATEM – Kocavilayet",
    "s": [
     "mesot",
     "sehirh",
@@ -610,7 +610,7 @@
    ]
   },
   "13M": {
-   "label": "13M - Kocavilayet â€“ Åehir Hastanesi â€“ ArpaÃ§sakarlar",
+   "label": "13M - Kocavilayet – Şehir Hastanesi – Arpaçsakarlar",
    "s": [
     "kocavilayet",
     "sehirh",
@@ -618,7 +618,7 @@
    ]
   },
   "15M": {
-   "label": "15M - YeÅŸilÃ§imen â€“ TÄ±rmÄ±l â€“ Akbelen â€“ MEÅOT â€“ Åehir Hastanesi",
+   "label": "15M - Yeşilçimen – Tırmıl – Akbelen – MEŞOT – Şehir Hastanesi",
    "s": [
     "yesilcimen",
     "tirmil",
@@ -628,7 +628,7 @@
    ]
   },
   "18M": {
-   "label": "18M - Ã‡arÅŸÄ± / Karaca Ä°lyas BaÅŸlangÄ±Ã§ â€“ Ã‡avuÅŸlu â€“ Åehir Hastanesi â€“ GÃ¼neykent Postanesi",
+   "label": "18M - Çarşı / Karaca İlyas Başlangıç – Çavuşlu – Şehir Hastanesi – Güneykent Postanesi",
    "s": [
     "karacailyas",
     "cavuslu",
@@ -637,14 +637,14 @@
    ]
   },
   "19M": {
-   "label": "19M - Ã–zgÃ¼rlÃ¼k (TÄ±rmÄ±l) â€“ Zeytinkent â€“ TÄ±p FakÃ¼ltesi / Ãœniversite Hastanesi",
+   "label": "19M - Özgürlük (Tırmıl) – Zeytinkent – Tıp Fakültesi / Üniversite Hastanesi",
    "s": [
     "tirmil",
     "unihast"
    ]
   },
   "20M": {
-   "label": "20M - Karaca Ä°lyas â€“ Ã‡arÅŸÄ± â€“ ArpaÃ§",
+   "label": "20M - Karaca İlyas – Çarşı – Arpaç",
    "s": [
     "karacailyas",
     "carsi",
@@ -652,14 +652,14 @@
    ]
   },
   "21": {
-   "label": "21 - Vipol â€“ 2. Ã‡evre Yolu â€“ BaÄŸlarbaÅŸÄ±",
+   "label": "21 - Vipol – 2. Çevre Yolu – Bağlarbaşı",
    "s": [
     "vipol",
     "baglarbasi"
    ]
   },
   "22M": {
-   "label": "22M - MEÅOT â€“ Ã‡arÅŸÄ± â€“ Stadyum",
+   "label": "22M - MEŞOT – Çarşı – Stadyum",
    "s": [
     "mesot",
     "carsi",
@@ -667,7 +667,7 @@
    ]
   },
   "23M": {
-   "label": "23M - Åehir Hastanesi â€“ Ã‡avuÅŸlu â€“ Stadyum",
+   "label": "23M - Şehir Hastanesi – Çavuşlu – Stadyum",
    "s": [
     "sehirh",
     "cavuslu",
@@ -675,7 +675,7 @@
    ]
   },
   "24M": {
-   "label": "24M - MEÅOT â€“ Åehir Hastanesi â€“ Ã‡aÄŸdaÅŸkent â€“ Soli â€“ Eski Mezitli",
+   "label": "24M - MEŞOT – Şehir Hastanesi – Çağdaşkent – Soli – Eski Mezitli",
    "s": [
     "mesot",
     "sehirh",
@@ -685,7 +685,7 @@
    ]
   },
   "25M": {
-   "label": "25M - MEÅOT â€“ Ã‡avuÅŸlu â€“ Tece / Tece KampÃ¼s",
+   "label": "25M - MEŞOT – Çavuşlu – Tece / Tece Kampüs",
    "s": [
     "mesot",
     "cavuslu",
@@ -694,7 +694,7 @@
    ]
   },
   "26M": {
-   "label": "26M - BaÄŸlarbaÅŸÄ± â€“ GMK â€“ Tece / Tece KampÃ¼s",
+   "label": "26M - Bağlarbaşı – GMK – Tece / Tece Kampüs",
    "s": [
     "baglarbasi",
     "gmk",
@@ -703,7 +703,7 @@
    ]
   },
   "28M": {
-   "label": "28M - Tece â€“ 2. Ã‡evre Yolu â€“ Ãœniversite â€“ Åehir Hastanesi â€“ MEÅOT",
+   "label": "28M - Tece – 2. Çevre Yolu – Üniversite – Şehir Hastanesi – MEŞOT",
    "s": [
     "tece",
     "unihast",
@@ -712,7 +712,7 @@
    ]
   },
   "29M": {
-   "label": "29M - Stadyum â€“ KÄ±z Yurdu â€“ GMK â€“ MEÅOT",
+   "label": "29M - Stadyum – Kız Yurdu – GMK – MEŞOT",
    "s": [
     "stadyum",
     "kizyurdu",
@@ -721,7 +721,7 @@
    ]
   },
   "30M": {
-   "label": "30M - Makine Ä°kmal â€“ ViranÅŸehir â€“ Soli â€“ Eski Mezitli",
+   "label": "30M - Makine İkmal – Viranşehir – Soli – Eski Mezitli",
    "s": [
     "makineikmal",
     "viransehir",
@@ -730,14 +730,14 @@
    ]
   },
   "31": {
-   "label": "31 - Tece â€“ Eski Mezitli",
+   "label": "31 - Tece – Eski Mezitli",
    "s": [
     "tece",
     "mezitli"
    ]
   },
   "32A": {
-   "label": "32A - MEÅOT â€“ Åehir Hastanesi â€“ Yeni Hal â€“ BaÄŸlarbaÅŸÄ± / BaÄŸcÄ±lar",
+   "label": "32A - MEŞOT – Şehir Hastanesi – Yeni Hal – Bağlarbaşı / Bağcılar",
    "s": [
     "mesot",
     "sehirh",
@@ -746,7 +746,7 @@
    ]
   },
   "32B": {
-   "label": "32B - MEÅOT â€“ Åehir Hastanesi â€“ Ã‡iftÃ§iler â€“ Yeni Hal â€“ BaÄŸlarbaÅŸÄ±",
+   "label": "32B - MEŞOT – Şehir Hastanesi – Çiftçiler – Yeni Hal – Bağlarbaşı",
    "s": [
     "mesot",
     "sehirh",
@@ -756,49 +756,49 @@
    ]
   },
   "33M": {
-   "label": "33M - MEÅOT â€“ Eski Mezitli Merkez",
+   "label": "33M - MEŞOT – Eski Mezitli Merkez",
    "s": [
     "mesot",
     "mezitli"
    ]
   },
   "37M": {
-   "label": "37M - MEÅOT â€“ Yusuf Kalkavan Anadolu Lisesi",
+   "label": "37M - MEŞOT – Yusuf Kalkavan Anadolu Lisesi",
    "s": [
     "mesot",
     "kalkavan"
    ]
   },
   "38M": {
-   "label": "38M - Karaca Ä°lyas BaÅŸlangÄ±Ã§ â€“ Yusuf Kalkavan Anadolu Lisesi",
+   "label": "38M - Karaca İlyas Başlangıç – Yusuf Kalkavan Anadolu Lisesi",
    "s": [
     "karacailyas",
     "kalkavan"
    ]
   },
   "50M": {
-   "label": "50M - Eski Otogar â€“ Eski Mezitli Merkez",
+   "label": "50M - Eski Otogar – Eski Mezitli Merkez",
    "s": [
     "eskiotogar",
     "mezitli"
    ]
   },
   "73M": {
-   "label": "73M - Ã‡ay Mahallesi Ä°.Ã–.O. â€“ MEÅOT",
+   "label": "73M - Çay Mahallesi İ.Ö.O. – MEŞOT",
    "s": [
     "caymah",
     "mesot"
    ]
   },
   "74M": {
-   "label": "74M - Åahin DiÅŸ â€“ Tece KampÃ¼s",
+   "label": "74M - Şahin Diş – Tece Kampüs",
    "s": [
     "sahindis",
     "tecekampus"
    ]
   },
   "75M": {
-   "label": "75M - Karaca Ä°lyas â€“ Buluklu â€“ Dorukkent",
+   "label": "75M - Karaca İlyas – Buluklu – Dorukkent",
    "s": [
     "karacailyas",
     "buluklu",
@@ -806,7 +806,7 @@
    ]
   },
   "75B": {
-   "label": "75B - Makine Ä°kmal â€“ Buluklu â€“ Doruk Kent",
+   "label": "75B - Makine İkmal – Buluklu – Doruk Kent",
    "s": [
     "makineikmal",
     "buluklu",
@@ -814,7 +814,7 @@
    ]
   },
   "76M": {
-   "label": "76M - Soli / Muhtar DuraÄŸÄ± â€“ Ãœniversite â€“ AMATEM â€“ Åehir Hastanesi â€“ Eski Mezitli",
+   "label": "76M - Soli / Muhtar Durağı – Üniversite – AMATEM – Şehir Hastanesi – Eski Mezitli",
    "s": [
     "soli",
     "unihast",
@@ -823,7 +823,7 @@
    ]
   },
   "77M": {
-   "label": "77M - Åehir Hastanesi â€“ MEÅOT â€“ Tece KampÃ¼s",
+   "label": "77M - Şehir Hastanesi – MEŞOT – Tece Kampüs",
    "s": [
     "sehirh",
     "mesot",
@@ -831,14 +831,14 @@
    ]
   },
   "78M": {
-   "label": "78M - Makine Ä°kmal â€“ Ä°stasyon â€“ Oto Galericiler Sitesi",
+   "label": "78M - Makine İkmal – İstasyon – Oto Galericiler Sitesi",
    "s": [
     "makineikmal",
     "istasyon"
    ]
   },
   "79M": {
-   "label": "79M - MEÅOT â€“ Åehir Hastanesi â€“ Siteler â€“ Åevket SÃ¼mer â€“ TaÅŸ Bina",
+   "label": "79M - MEŞOT – Şehir Hastanesi – Siteler – Şevket Sümer – Taş Bina",
    "s": [
     "mesot",
     "sehirh",
@@ -847,14 +847,14 @@
    ]
   },
   "80M": {
-   "label": "80M - 80 / 80M: Soli â€“ EsenbaÄŸlar â€“ UlaÅŸtÄ±rma Okulu",
+   "label": "80M - 80 / 80M: Soli – Esenbağlar – Ulaştırma Okulu",
    "s": [
     "soli",
     "esenbaglar"
    ]
   },
   "110": {
-   "label": "110 - NacarlÄ± â€“ BaÄŸlarbaÅŸÄ± â€“ Tarsus",
+   "label": "110 - Nacarlı – Bağlarbaşı – Tarsus",
    "s": [
     "nacarli",
     "baglarbasi",
@@ -862,14 +862,14 @@
    ]
   },
   "113": {
-   "label": "113 - MEÅOT â€“ Demirhisar",
+   "label": "113 - MEŞOT – Demirhisar",
    "s": [
     "mesot",
     "demirhisar"
    ]
   },
   "115": {
-   "label": "115 - MEÅOT â€“ Esenli â€“ Hebilli (DikilitaÅŸ)",
+   "label": "115 - MEŞOT – Esenli – Hebilli (Dikilitaş)",
    "s": [
     "mesot",
     "esenli",
@@ -877,42 +877,42 @@
    ]
   },
   "118": {
-   "label": "118 - Karaca Ä°lyas BaÅŸlangÄ±Ã§ â€“ Meydan DuraÄŸÄ±",
+   "label": "118 - Karaca İlyas Başlangıç – Meydan Durağı",
    "s": [
     "karacailyas",
     "meydan"
    ]
   },
   "122": {
-   "label": "122 - MEÅOT â€“ Ä°hsaniye",
+   "label": "122 - MEŞOT – İhsaniye",
    "s": [
     "mesot",
     "ihsaniye"
    ]
   },
   "124": {
-   "label": "124 - Karaca Ä°lyas BaÅŸlangÄ±Ã§ â€“ Ã‡Ä±narlÄ± Ã‡eÅŸme",
+   "label": "124 - Karaca İlyas Başlangıç – Çınarlı Çeşme",
    "s": [
     "karacailyas",
     "cinarlicesme"
    ]
   },
   "138": {
-   "label": "138 - MEÅOT â€“ Parmakkurdu",
+   "label": "138 - MEŞOT – Parmakkurdu",
    "s": [
     "mesot",
     "parmakkurdu"
    ]
   },
   "145": {
-   "label": "145 - MEÅOT â€“ TakanlÄ± Son Durak",
+   "label": "145 - MEŞOT – Takanlı Son Durak",
    "s": [
     "mesot",
     "takanli"
    ]
   },
   "146": {
-   "label": "146 - Karaca Ä°lyas â€“ KayrakkeÅŸli / Meydan",
+   "label": "146 - Karaca İlyas – Kayrakkeşli / Meydan",
    "s": [
     "karacailyas",
     "kayrakkesli",
@@ -920,7 +920,7 @@
    ]
   },
   "150": {
-   "label": "150 - MEÅOT â€“ BozÃ¶n â€“ TurunÃ§lu Son Durak",
+   "label": "150 - MEŞOT – Bozön – Turunçlu Son Durak",
    "s": [
     "mesot",
     "bozon",
@@ -928,7 +928,7 @@
    ]
   },
   "153": {
-   "label": "153 - Tece â€“ Davultepe â€“ DoÄŸlu",
+   "label": "153 - Tece – Davultepe – Doğlu",
    "s": [
     "tece",
     "davultepe",
@@ -936,7 +936,7 @@
    ]
   },
   "156": {
-   "label": "156 - Karaca Ä°lyas â€“ Erdemli â€“ Kumkuyu",
+   "label": "156 - Karaca İlyas – Erdemli – Kumkuyu",
    "s": [
     "karacailyas",
     "erdemli",
@@ -945,28 +945,28 @@
    "idle": true
   },
   "158": {
-   "label": "158 - Karaca Ä°lyas â€“ ArslankÃ¶y â€“ Ã‡atak",
+   "label": "158 - Karaca İlyas – Arslanköy – Çatak",
    "s": [
     "karacailyas",
     "arslankoy"
    ]
   },
   "159": {
-   "label": "159 - Karaca Ä°lyas BaÅŸlangÄ±Ã§ â€“ Horozlu Meydan",
+   "label": "159 - Karaca İlyas Başlangıç – Horozlu Meydan",
    "s": [
     "karacailyas",
     "horozlu"
    ]
   },
   "162": {
-   "label": "162 - MEÅOT â€“ YeÅŸilova",
+   "label": "162 - MEŞOT – Yeşilova",
    "s": [
     "mesot",
     "yesilova"
    ]
   },
   "163": {
-   "label": "163 - Karaca Ä°lyas â€“ Ã‡aÄŸlarca â€“ DemirÄ±ÅŸÄ±k",
+   "label": "163 - Karaca İlyas – Çağlarca – Demirışık",
    "s": [
     "karacailyas",
     "caglarca",
@@ -974,14 +974,14 @@
    ]
   },
   "166": {
-   "label": "166 - Meydan DuraÄŸÄ± â€“ Kisecik Meydan",
+   "label": "166 - Meydan Durağı – Kisecik Meydan",
    "s": [
     "meydan",
     "kisecik"
    ]
   },
   "170": {
-   "label": "170 - MEÅOT â€“ Erdemli â€“ KÄ±zkalesi / NarlÄ±kuyu â€“ Silifke â€“ TaÅŸucu",
+   "label": "170 - MEŞOT – Erdemli – Kızkalesi / Narlıkuyu – Silifke – Taşucu",
    "s": [
     "mesot",
     "erdemli",
@@ -993,7 +993,7 @@
    ]
   },
   "170-D": {
-   "label": "170-D - TAÅUCU - GMK - AKBELEN - MEÅOT",
+   "label": "170-D - TAŞUCU - GMK - AKBELEN - MEŞOT",
    "s": [
     "tasucu",
     "erdemli",
@@ -1004,21 +1004,21 @@
    ]
   },
   "172": {
-   "label": "172 - SoÄŸuksu Camii â€“ Silifke Otogar",
+   "label": "172 - Soğuksu Camii – Silifke Otogar",
    "s": [
     "soguksu",
     "silifkeotogar"
    ]
   },
   "173": {
-   "label": "173 - MEÅOT â€“ Ã‡iftepÄ±nar",
+   "label": "173 - MEŞOT – Çiftepınar",
    "s": [
     "mesot",
     "ciftepinar"
    ]
   },
   "177": {
-   "label": "177 - Kumkuyu â€“ KocahasanlÄ± â€“ Erdemli â€“ ArpaÃ§bahÅŸiÅŸ â€“ Ã‡eÅŸmeli â€“ Tece â€“ Davultepe â€“ Mezitli â€“ Ãœniversite Hastanesi â€“ MEÅOT â€“ Åehir Hastanesi",
+   "label": "177 - Kumkuyu – Kocahasanlı – Erdemli – Arpaçbahşiş – Çeşmeli – Tece – Davultepe – Mezitli – Üniversite Hastanesi – MEŞOT – Şehir Hastanesi",
    "s": [
     "kumkuyu",
     "kocahasanli",
@@ -1034,7 +1034,7 @@
    ]
   },
   "214": {
-   "label": "214 - Ãœniversite â€“ Akgedik â€“ DadalÄ± â€“ Kayadibi â€“ SaÄŸlÄ±klÄ± â€“ KurbanlÄ±",
+   "label": "214 - Üniversite – Akgedik – Dadalı – Kayadibi – Sağlıklı – Kurbanlı",
    "s": [
     "tarsusuni",
     "akgedik",
@@ -1045,7 +1045,7 @@
    ]
   },
   "264": {
-   "label": "264 - Tarsus â€“ Yenice â€“ Atgirmez â€“ GÃ¼nyurdu",
+   "label": "264 - Tarsus – Yenice – Atgirmez – Günyurdu",
    "s": [
     "tarsus",
     "yenice",
@@ -1053,7 +1053,7 @@
    ]
   },
   "303": {
-   "label": "303 - Anamur Otogar â€“ AlakÃ¶prÃ¼ â€“ OrmancÄ±k",
+   "label": "303 - Anamur Otogar – Alaköprü – Ormancık",
    "s": [
     "anamur",
     "alakopru",
@@ -1061,7 +1061,7 @@
    ]
   },
   "650": {
-   "label": "650 - Mersin KÄ±z Yurdu â€“ Tarsus Ãœniversitesi",
+   "label": "650 - Mersin Kız Yurdu – Tarsus Üniversitesi",
    "s": [
     "kizyurdu",
     "tarsusuni"
@@ -1070,7 +1070,7 @@
  },
  "places": {
   "forum": {
-   "n": "Forum Mersin AlÄ±ÅŸveriÅŸ Merkezi",
+   "n": "Forum Mersin Alışveriş Merkezi",
    "a": [
     "forum mersin alisveris merkezi",
     "forum mersin",
@@ -1085,7 +1085,7 @@
    ]
   },
   "uni": {
-   "n": "Mersin Ãœniversitesi",
+   "n": "Mersin Üniversitesi",
    "a": [
     "mersin universitesi",
     "mersin uni",
@@ -1104,7 +1104,7 @@
    ]
   },
   "sehirh": {
-   "n": "Mersin Åehir Hastanesi",
+   "n": "Mersin Şehir Hastanesi",
    "a": [
     "mersin sehir hastanesi",
     "sehir hastanesi",
@@ -1119,7 +1119,7 @@
    ]
   },
   "mesot": {
-   "n": "MEÅOT (Otogar)",
+   "n": "MEŞOT (Otogar)",
    "a": [
     "mersin otogari",
     "sehirlerarasi otobus terminali",
@@ -1135,7 +1135,7 @@
    ]
   },
   "tasucu": {
-   "n": "TaÅŸucu Ä°skele",
+   "n": "Taşucu İskele",
    "a": [
     "tasucu iskele",
     "tasucu limani",
@@ -1149,7 +1149,7 @@
    ]
   },
   "carsi": {
-   "n": "Ã‡arÅŸÄ±",
+   "n": "Çarşı",
    "a": [
     "sehir merkezi",
     "mersin carsi",
@@ -1164,7 +1164,7 @@
    ]
   },
   "karacailyas": {
-   "n": "Karaca Ä°lyas BaÅŸlangÄ±Ã§",
+   "n": "Karaca İlyas Başlangıç",
    "a": [
     "karaca ilyas baslangic",
     "karaca ilyas",
@@ -1190,7 +1190,7 @@
    ]
   },
   "tecekampus": {
-   "n": "Tece KampÃ¼s",
+   "n": "Tece Kampüs",
    "a": [
     "denizcilik fakultesi",
     "tece yerleskesi",
@@ -1217,7 +1217,7 @@
    ]
   },
   "arpacsakarlar": {
-   "n": "ArpaÃ§sakarlar",
+   "n": "Arpaçsakarlar",
    "a": [
     "arpac sakarlar",
     "arpacsakarlar",
@@ -1231,7 +1231,7 @@
    ]
   },
   "yesilcimen": {
-   "n": "YeÅŸilÃ§imen",
+   "n": "Yeşilçimen",
    "a": [
     "yesilcimen"
    ],
@@ -1243,7 +1243,7 @@
    ]
   },
   "tirmil": {
-   "n": "Ã–zgÃ¼rlÃ¼k (TÄ±rmÄ±l)",
+   "n": "Özgürlük (Tırmıl)",
    "a": [
     "ozgurluk",
     "tirmil"
@@ -1268,7 +1268,7 @@
    ]
   },
   "cavuslu": {
-   "n": "Ã‡avuÅŸlu",
+   "n": "Çavuşlu",
    "a": [
     "cavuslu"
    ],
@@ -1280,7 +1280,7 @@
    ]
   },
   "guneykent": {
-   "n": "GÃ¼neykent Postanesi",
+   "n": "Güneykent Postanesi",
    "a": [
     "guneykent postanesi",
     "guneykent"
@@ -1293,7 +1293,7 @@
    ]
   },
   "arpac": {
-   "n": "ArpaÃ§bahÅŸiÅŸ",
+   "n": "Arpaçbahşiş",
    "a": [
     "arpacbahsis"
    ],
@@ -1317,7 +1317,7 @@
    ]
   },
   "baglarbasi": {
-   "n": "BaÄŸlarbaÅŸÄ±",
+   "n": "Bağlarbaşı",
    "a": [
     "baglarbasi"
    ],
@@ -1343,7 +1343,7 @@
    ]
   },
   "cagdaskent": {
-   "n": "Ã‡aÄŸdaÅŸkent",
+   "n": "Çağdaşkent",
    "a": [
     "cagdaskent"
    ],
@@ -1383,7 +1383,7 @@
    ]
   },
   "kizyurdu": {
-   "n": "KÄ±z Yurdu",
+   "n": "Kız Yurdu",
    "a": [
     "kyk kiz yurdu",
     "kiz yurdu",
@@ -1397,7 +1397,7 @@
    ]
   },
   "makineikmal": {
-   "n": "Makine Ä°kmal",
+   "n": "Makine İkmal",
    "a": [
     "makine ikmal"
    ],
@@ -1409,7 +1409,7 @@
    ]
   },
   "viransehir": {
-   "n": "ViranÅŸehir",
+   "n": "Viranşehir",
    "a": [
     "viransehir"
    ],
@@ -1436,7 +1436,7 @@
    ]
   },
   "ciftciler": {
-   "n": "Ã‡iftÃ§iler",
+   "n": "Çiftçiler",
    "a": [
     "ciftciler"
    ],
@@ -1474,7 +1474,7 @@
    ]
   },
   "caymah": {
-   "n": "Ã‡ay Mahallesi",
+   "n": "Çay Mahallesi",
    "a": [
     "cay mahallesi"
    ],
@@ -1486,7 +1486,7 @@
    ]
   },
   "sahindis": {
-   "n": "Åahin DiÅŸ",
+   "n": "Şahin Diş",
    "a": [
     "sahin dis"
    ],
@@ -1522,7 +1522,7 @@
    ]
   },
   "istasyon": {
-   "n": "Ä°stasyon",
+   "n": "İstasyon",
    "a": [
     "tren istasyonu",
     "mersin gari",
@@ -1549,7 +1549,7 @@
    ]
   },
   "tasbina": {
-   "n": "TaÅŸ Bina",
+   "n": "Taş Bina",
    "a": [
     "tas bina"
    ],
@@ -1561,7 +1561,7 @@
    ]
   },
   "esenbaglar": {
-   "n": "EsenbaÄŸlar",
+   "n": "Esenbağlar",
    "a": [
     "esenbaglar"
    ],
@@ -1573,7 +1573,7 @@
    ]
   },
   "nacarli": {
-   "n": "NacarlÄ±",
+   "n": "Nacarlı",
    "a": [
     "nacarli"
    ],
@@ -1621,7 +1621,7 @@
    ]
   },
   "hebilli": {
-   "n": "Hebilli (DikilitaÅŸ)",
+   "n": "Hebilli (Dikilitaş)",
    "a": [
     "dikilitas",
     "hebilli"
@@ -1634,7 +1634,7 @@
    ]
   },
   "meydan": {
-   "n": "Meydan DuraÄŸÄ±",
+   "n": "Meydan Durağı",
    "a": [
     "meydan duragi"
    ],
@@ -1646,7 +1646,7 @@
    ]
   },
   "cinarlicesme": {
-   "n": "Ã‡Ä±narlÄ± Ã‡eÅŸme",
+   "n": "Çınarlı Çeşme",
    "a": [
     "cinarli cesme"
    ],
@@ -1670,7 +1670,7 @@
    ]
   },
   "takanli": {
-   "n": "TakanlÄ± Son Durak",
+   "n": "Takanlı Son Durak",
    "a": [
     "takanli son durak",
     "takanli"
@@ -1683,7 +1683,7 @@
    ]
   },
   "kayrakkesli": {
-   "n": "KayrakkeÅŸli",
+   "n": "Kayrakkeşli",
    "a": [
     "kayrakkesli"
    ],
@@ -1695,7 +1695,7 @@
    ]
   },
   "bozon": {
-   "n": "BozÃ¶n",
+   "n": "Bozön",
    "a": [
     "bozon"
    ],
@@ -1707,7 +1707,7 @@
    ]
   },
   "turunclu": {
-   "n": "TurunÃ§lu Son Durak",
+   "n": "Turunçlu Son Durak",
    "a": [
     "turunclu son durak",
     "turunclu"
@@ -1732,7 +1732,7 @@
    ]
   },
   "doglu": {
-   "n": "DoÄŸlu",
+   "n": "Doğlu",
    "a": [
     "doglu"
    ],
@@ -1769,7 +1769,7 @@
    ]
   },
   "arslankoy": {
-   "n": "ArslankÃ¶y",
+   "n": "Arslanköy",
    "a": [
     "arslankoy"
    ],
@@ -1794,7 +1794,7 @@
    ]
   },
   "yesilova": {
-   "n": "YeÅŸilova",
+   "n": "Yeşilova",
    "a": [
     "yesilova"
    ],
@@ -1806,7 +1806,7 @@
    ]
   },
   "caglarca": {
-   "n": "Ã‡aÄŸlarca",
+   "n": "Çağlarca",
    "a": [
     "caglarca"
    ],
@@ -1818,7 +1818,7 @@
    ]
   },
   "demirisik": {
-   "n": "DemirÄ±ÅŸÄ±k",
+   "n": "Demirışık",
    "a": [
     "demirisik"
    ],
@@ -1844,7 +1844,7 @@
    ]
   },
   "kizkalesi": {
-   "n": "KÄ±zkalesi",
+   "n": "Kızkalesi",
    "a": [
     "kizkalesi"
    ],
@@ -1856,7 +1856,7 @@
    ]
   },
   "narlikuyu": {
-   "n": "NarlÄ±kuyu",
+   "n": "Narlıkuyu",
    "a": [
     "narlikuyu"
    ],
@@ -1880,7 +1880,7 @@
    ]
   },
   "soguksu": {
-   "n": "SoÄŸuksu Camii",
+   "n": "Soğuksu Camii",
    "a": [
     "soguksu camii"
    ],
@@ -1905,7 +1905,7 @@
    ]
   },
   "ciftepinar": {
-   "n": "Ã‡iftepÄ±nar",
+   "n": "Çiftepınar",
    "a": [
     "ciftepinar"
    ],
@@ -1917,7 +1917,7 @@
    ]
   },
   "kocahasanli": {
-   "n": "KocahasanlÄ±",
+   "n": "Kocahasanlı",
    "a": [
     "kocahasanli"
    ],
@@ -1929,7 +1929,7 @@
    ]
   },
   "cesmeli": {
-   "n": "Ã‡eÅŸmeli",
+   "n": "Çeşmeli",
    "a": [
     "cesmeli"
    ],
@@ -1953,7 +1953,7 @@
    ]
   },
   "dadali": {
-   "n": "DadalÄ±",
+   "n": "Dadalı",
    "a": [
     "dadali"
    ],
@@ -1977,7 +1977,7 @@
    ]
   },
   "saglikli": {
-   "n": "SaÄŸlÄ±klÄ±",
+   "n": "Sağlıklı",
    "a": [
     "saglikli"
    ],
@@ -1989,7 +1989,7 @@
    ]
   },
   "kurbanli": {
-   "n": "KurbanlÄ±",
+   "n": "Kurbanlı",
    "a": [
     "kurbanli"
    ],
@@ -2013,7 +2013,7 @@
    ]
   },
   "gunyurdu": {
-   "n": "GÃ¼nyurdu",
+   "n": "Günyurdu",
    "a": [
     "gunyurdu"
    ],
@@ -2038,7 +2038,7 @@
    ]
   },
   "alakopru": {
-   "n": "AlakÃ¶prÃ¼",
+   "n": "Alaköprü",
    "a": [
     "alakopru"
    ],
@@ -2050,7 +2050,7 @@
    ]
   },
   "ormancik": {
-   "n": "OrmancÄ±k",
+   "n": "Ormancık",
    "a": [
     "ormancik"
    ],
@@ -2062,7 +2062,7 @@
    ]
   },
   "tarsusuni": {
-   "n": "Tarsus Ãœniversitesi",
+   "n": "Tarsus Üniversitesi",
    "a": [
     "tarsus universitesi"
    ],
@@ -2074,7 +2074,7 @@
    ]
   },
   "ihsaniye": {
-   "n": "Ä°hsaniye",
+   "n": "İhsaniye",
    "a": [
     "bagcilar",
     "ihsaniye"
@@ -2087,7 +2087,7 @@
    ]
   },
   "gmk": {
-   "n": "GMK BulvarÄ± (Forum)",
+   "n": "GMK Bulvarı (Forum)",
    "a": [
     "gazi mustafa kemal",
     "gmk bulvari",
@@ -2101,7 +2101,7 @@
    ]
   },
   "cemcem": {
-   "n": "Cemcem DuraÄŸÄ±",
+   "n": "Cemcem Durağı",
    "a": [
     "cemcem duragi",
     "cemcem"
@@ -2114,7 +2114,7 @@
    ]
   },
   "tasucu2": {
-   "n": "TaÅŸucu Ã‡arÅŸÄ±",
+   "n": "Taşucu Çarşı",
    "a": [
     "tasucu carsi"
    ],
