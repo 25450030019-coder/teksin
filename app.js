@@ -188,11 +188,18 @@ function bindEvents(){
  bindQ();
  [["uni"],["sehirh"],["mesot"],["forum"]].forEach(function(c){var k=c[0];if(!PLACES[k])return;var b=document.createElement("button");b.textContent=k==="sehirh"?"Şehir Hastanesi":k==="forum"?"Forum Mersin":PLACES[k].n;b.onclick=function(){q.value=PLACES[k].n;run("git")};$("chips").appendChild(b)});
  var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
- $("mic").onclick=function(){say("");if(!SR){say("Bu tarayıcıda sesli komut desteklenmiyor.");return}
-  try{var r=new SR();r.lang="tr-TR";r.interimResults=false;r.maxAlternatives=1;
-   r.onresult=function(e){q.value=e.results[0][0].transcript;run("auto")};
-   r.onerror=function(e){say((e.error==="not-allowed"||e.error==="service-not-allowed")?"Mikrofon izni verilmedi.":"Ses alınamadı, tekrar dene.")};
-   r.start()}catch(x){say("Sesli komut başlatılamadı.")}};
+ var REC=null,QPH=q.placeholder;
+ function micState(on){var m=$("mic");m.classList.toggle("rec",on);m.setAttribute("aria-pressed",on?"true":"false");
+  m.setAttribute("aria-label",on?"Dinlemeyi durdur":"Sesle söyle");q.placeholder=on?"Dinleniyor…":QPH}
+ $("mic").onclick=function(){if(REC){REC.stop();return}
+  say("");if(!SR){say("Bu tarayıcıda sesli komut desteklenmiyor.");return}
+  try{var r=new SR();r.lang="tr-TR";r.interimResults=true;r.maxAlternatives=1;
+   r.onresult=function(e){var t="",fin=false;for(var i=0;i<e.results.length;i++){t+=e.results[i][0].transcript;if(e.results[i].isFinal)fin=true}
+    q.value=t;if(fin){REC=null;micState(false);r.stop();run("auto")}};
+   r.onerror=function(e){if(e.error==="aborted")return;say((e.error==="not-allowed"||e.error==="service-not-allowed")?"Mikrofon izni verilmedi.":"Ses alınamadı, tekrar dene.")};
+   r.onend=function(){if(REC===r){REC=null;micState(false);if(msg.textContent==="Dinleniyor…")say("")}};
+   REC=r;closeQ();q.value="";micState(true);say("Dinleniyor…");r.start()}
+  catch(x){REC=null;micState(false);say("Sesli komut başlatılamadı.")}};
 }
 
 /* ---------- Alt panel (cekilebilir) ---------- */

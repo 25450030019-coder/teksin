@@ -86,6 +86,8 @@ button:focus-visible,.rowopt:focus-visible{outline:2px solid var(--navy);outline
 .stoplbl{background:rgba(255,255,255,.92);border:none;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.2);color:var(--ink);font-size:11px;font-weight:600;padding:2px 6px}
 .stoplbl:before{display:none}
 .me{width:20px;height:20px;border-radius:50%;background:#1E88E5;border:3px solid #fff;box-shadow:0 0 0 0 rgba(30,136,229,.5);animation:pulse 2s infinite;box-sizing:border-box}
+.mic.rec{background:var(--plum);border-color:var(--plum);color:#fff;animation:micpulse 1.4s ease-out infinite}
+@keyframes micpulse{0%{box-shadow:0 0 0 0 rgba(181,66,138,.55)}100%{box-shadow:0 0 0 14px rgba(181,66,138,0)}}
 @keyframes pulse{70%{box-shadow:0 0 0 16px rgba(30,136,229,0)}100%{box-shadow:0 0 0 0 rgba(30,136,229,0)}}
 .busico{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--bus);color:var(--bus-ink);border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);font-size:10px;font-weight:700;box-sizing:border-box}
 .pin{filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
