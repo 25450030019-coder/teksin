@@ -1,13 +1,46 @@
 /* Teksin prototip - arayuz katmani: Leaflet + OpenStreetMap, gercek konum, sesli komut, yapay zeka cagrisi. */
 var $=function(id){return document.getElementById(id)};
 var fromSel=$("from"),q=$("q"),msg=$("msg"),out=$("out"),locBtn=$("loc"),mapbox=document.querySelector(".mapbox");
-var OPTS=[],SEL=0,EXP=-1,ETAS=[],BUSPATH=[],timer=null,LOP=null,LCTX=null,DEMO=null,TOKEN=0,MAP=null,LAYER=null,BUS=null;
+var FROM="gps",SUG=[],SUGI=0,OPTS=[],SEL=0,EXP=-1,ETAS=[],BUSPATH=[],timer=null,LOP=null,LCTX=null,DEMO=null,TOKEN=0,MAP=null,LAYER=null,BUS=null;
 var DEBUG=/[?&]debug/.test(location.search);
 var still=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function addOpt(v,t){var o=document.createElement("option");o.value=v;o.textContent=t;fromSel.appendChild(o)}
-function syncLoc(){var on=fromSel.value==="gps";locBtn.classList.toggle("on",on);locBtn.setAttribute("aria-pressed",on?"true":"false")}
-function originPlace(){return fromSel.value==="gps"?USERP:PLACES[fromSel.value]}
+/* ---------- Nereden: yazilabilir kutu + oneriler ---------- */
+var sugBox=$("fromlist");
+function setFrom(k){FROM=k;fromSel.value=k==="gps"?"":PLACES[k].n;syncLoc()}
+function matchPlaces(text){var n=norm(text),res=[];if(!n)return[];
+ Object.keys(PLACES).forEach(function(k){var P=PLACES[k],best=99,names=[norm(P.n)].concat(P.a);
+  names.forEach(function(a){var s=a.indexOf(n)===0?0:a.indexOf(" "+n)>=0?1:(n.indexOf(a)===0&&a.length>=3)?2:99;if(s<best)best=s});
+  if(best<99)res.push({k:k,s:best,l:P.n.length})});
+ res.sort(function(a,b){return a.s-b.s||a.l-b.l});
+ var keys=res.map(function(x){return x.k});
+ if(!keys.length)keys=fuzzy(n);
+ return keys.slice(0,8)}
+function closeSug(){sugBox.hidden=true;SUG=[];fromSel.setAttribute("aria-expanded","false")}
+function showSug(){var t=fromSel.value.trim(),keys=t?matchPlaces(t):["uni","sehirh","mesot","forum"].filter(function(k){return PLACES[k]});
+ SUG=["gps"].concat(keys);SUGI=t&&keys.length?1:0;
+ sugBox.innerHTML=SUG.map(function(k,i){return '<button type="button" role="option" data-k="'+k+'"'+(k==="gps"?' class="gps'+(i===SUGI?' on':'')+'"':(i===SUGI?' class="on"':''))+'>'+(k==="gps"?"Konumum":esc(PLACES[k].n))+'</button>'}).join("")+(t&&!keys.length?'<div class="cap" style="padding:8px 16px">Bulunamadı</div>':'');
+ Array.prototype.forEach.call(sugBox.querySelectorAll("button"),function(b){
+  b.addEventListener("pointerdown",function(e){e.preventDefault()});
+  b.onclick=function(){pickFrom(b.getAttribute("data-k"))}});
+ sugBox.hidden=false;fromSel.setAttribute("aria-expanded","true")}
+function pickFrom(k){closeSug();if(k==="gps"){locate(true);return}if(k!==FROM){setFrom(k);resetResults()}else setFrom(k)}
+function commitFrom(){var t=fromSel.value.trim();
+ if(!t){if(FROM!=="gps")pickFrom("gps");return}
+ if(FROM!=="gps"&&t===PLACES[FROM].n)return;
+ var keys=matchPlaces(t);if(keys.length){pickFrom(keys[0]);return}
+ say("“"+t+"” bulunamadı, listeden seç.");setFrom(FROM)}
+function bindFrom(){
+ fromSel.addEventListener("focus",function(){fromSel.select();showSug()});
+ fromSel.addEventListener("input",function(){say("");showSug()});
+ fromSel.addEventListener("keydown",function(e){
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){if(sugBox.hidden)showSug();e.preventDefault();SUGI=(SUGI+(e.key==="ArrowDown"?1:-1)+SUG.length)%SUG.length;
+   Array.prototype.forEach.call(sugBox.querySelectorAll("button"),function(b,i){b.classList.toggle("on",i===SUGI)})}
+  else if(e.key==="Enter"){e.preventDefault();if(!sugBox.hidden&&SUG.length&&(SUGI>0||!fromSel.value.trim()))pickFrom(SUG[SUGI]);else commitFrom();closeSug();fromSel.blur()}
+  else if(e.key==="Escape"){closeSug();setFrom(FROM)}});
+ fromSel.addEventListener("blur",function(){closeSug();commitFrom()})}
+function syncLoc(){var on=FROM==="gps";locBtn.classList.toggle("on",on);locBtn.setAttribute("aria-pressed",on?"true":"false")}
+function originPlace(){return FROM==="gps"?USERP:PLACES[FROM]}
 function sp(id){return STOPS[id].ll}
 function say(t){msg.textContent=t}
 var WALK='<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 5.5c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM9.8 8.9L7 23h2.1l1.8-8 2.1 2v6h2v-7.5l-2.1-2 .6-3C14.8 12 16.8 13 19 13v-2c-1.9 0-3.5-1-4.3-2.4l-1-1.6c-.4-.6-1-1-1.7-1-.3 0-.5.1-.8.1L6 8.3V13h2V9.6l1.8-.7"/></svg>';
@@ -34,8 +67,8 @@ function drawMap(op,ctx){LOP=op;LCTX=ctx;LAYER.clearLayers();BUS=null;var on={},
  Object.keys(STOPS).forEach(function(k){var st=STOPS[k],h2=!!on[k];
   var m=L.marker(st.ll,{icon:L.divIcon({className:"",html:'<div class="stopdot'+(h2?' on':'')+'"></div>',iconSize:h2?[18,18]:[14,14],iconAnchor:h2?[9,9]:[7,7]}),keyboard:false,zIndexOffset:h2?500:0}).addTo(LAYER);
   m.bindTooltip(st.n+(st.c?" · "+st.c:""),{permanent:h2,direction:"top",offset:[0,-8],className:"stoplbl"})});
- var me=(fromSel.value==="gps")?USERP:(ctx&&ctx.o);
- if(me){var isGps=fromSel.value==="gps";
+ var me=(FROM==="gps")?USERP:(ctx&&ctx.o);
+ if(me){var isGps=FROM==="gps";
   L.marker(me.ll,{icon:L.divIcon({className:"",html:isGps?'<div class="me"></div>':'<div class="stopdot on"></div>',iconSize:[20,20],iconAnchor:[10,10]}),keyboard:false,zIndexOffset:900}).addTo(LAYER)}
  if(ctx&&ctx.d){L.marker(ctx.d.ll,{icon:L.divIcon({className:"",html:PIN,iconSize:[30,40],iconAnchor:[15,36]}),keyboard:false,zIndexOffset:1000}).addTo(LAYER)}
  if(op){BUS=L.marker(BUSPATH[0],{icon:L.divIcon({className:"",html:'<div class="busico">'+esc(op.legs[0].l)+'</div>',iconSize:[34,34],iconAnchor:[17,17]}),keyboard:false,zIndexOffset:950}).addTo(LAYER);
@@ -97,6 +130,7 @@ function go(mode,p,text){
   if(p.cands&&p.cands.length){out.innerHTML=card('<p class="title">Şunu mu demek istedin?</p><div class="cap" style="padding:2px 0 0">“'+esc(text)+'” tam eşleşmedi, en yakın yerler:</div>'+chipsHtml(p.cands));bindChips(mode);return}
   if(p.from){out.innerHTML=card('<p class="title">'+esc(PLACES[p.from].n)+' yerinden gideceksin</p><div class="cap" style="padding:2px 0 0">Nereye gideceğini de yaz.</div>');return}
   out.innerHTML=card('<p class="title">Gitmek istediğin yeri anlayamadım</p><div class="cap" style="padding:2px 0 0">Bu örnekte şu yerler var:</div>'+chipsHtml(Object.keys(PLACES)));bindChips(mode);return}
+ if(p.from&&p.from!==p.to){setFrom(p.from);q.value=PLACES[p.to].n}
  var o=p.from?PLACES[p.from]:originPlace(),d=PLACES[p.to];
  if(mode==="don"){var t=o;o=d;d=t}
  var read='<div class="read">Hedef: <b>'+esc(d.n)+'</b> · başlangıç: <b>'+esc(o.n)+'</b></div>';
@@ -112,7 +146,7 @@ function go(mode,p,text){
 
 /* ---------- Konum ---------- */
 function resetResults(){TOKEN++;OPTS=[];ETAS=[];stopTimer();out.innerHTML="";say("");drawMap(null,null)}
-function locate(explicit){fromSel.value="gps";syncLoc();if(explicit)resetResults();
+function locate(explicit){setFrom("gps");if(explicit)resetResults();
  var fallback=function(m){USERP=DEMO;if(explicit&&m)say(m);drawMap(null,null);if(explicit)MAP.setView(USERP.ll,14)};
  if(!navigator.geolocation){fallback("Bu tarayıcı konumu desteklemiyor, örnek konum kullanılıyor.");return}
  navigator.geolocation.getCurrentPosition(function(pos){var ll=[pos.coords.latitude,pos.coords.longitude],ns=nearestStops(ll);
@@ -123,7 +157,7 @@ function locate(explicit){fromSel.value="gps";syncLoc();if(explicit)resetResults
 /* ---------- Olaylar ---------- */
 function bindEvents(){
  $("loc").onclick=function(){locate(true)};$("zl").onclick=function(){locate(true)};
- fromSel.onchange=function(){syncLoc();resetResults()};
+ bindFrom();
  $("git").onclick=function(){run("git")};$("don").onclick=function(){run("don")};
  q.addEventListener("keydown",function(e){if(e.key==="Enter"){run("auto")}});
  q.addEventListener("input",function(){say("")});
@@ -153,7 +187,7 @@ settle(true,true);
 /* ---------- Baslat ---------- */
 fetch("data.json").then(function(r){return r.json()}).then(function(d){
  setData(d);DEMO=USERP;
- addOpt("gps","Konumum");Object.keys(PLACES).forEach(function(k){addOpt(k,PLACES[k].n)});fromSel.value="gps";
+ setFrom("gps");
  syncLoc();initMap();bindEvents();fitAll();drawMap(null,null);locate(false);
  if(DEBUG)say("Hata ayıklama: haritaya tıklayınca koordinat yazılır.");
 }).catch(function(){say("Veri yüklenemedi. Siteyi bir web sunucusundan açın (dosyaya çift tıklamak çalışmaz).")});

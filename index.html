@@ -26,7 +26,8 @@
 
   <div class="field">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3h2v18H5zM8 4h10l-2.5 4L18 12H8z"/></svg>
-    <div class="col"><label for="from">Nereden</label><select id="from"></select></div>
+    <div class="col"><label for="from">Nereden</label><input id="from" type="text" autocomplete="off" placeholder="Konumum" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="fromlist"></div>
+    <div id="fromlist" class="sugg" role="listbox" aria-label="Başlangıç önerileri" hidden></div>
     <button id="loc" class="mini on" aria-pressed="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg>Konumum</button>
   </div>
 
