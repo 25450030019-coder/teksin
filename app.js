@@ -10,20 +10,24 @@ var sugBox=$("fromlist");
 function setFrom(k){FROM=k;fromSel.value=k==="gps"?"":PLACES[k].n;syncLoc()}
 function matchPlaces(text){var n=norm(text),res=[];if(!n)return[];
  Object.keys(PLACES).forEach(function(k){var P=PLACES[k],best=99,names=[norm(P.n)].concat(P.a);
-  names.forEach(function(a){var s=a.indexOf(n)===0?0:a.indexOf(" "+n)>=0?1:(n.indexOf(a)===0&&a.length>=3)?2:99;if(s<best)best=s});
+  names.forEach(function(a){var s=a.indexOf(n)===0?0:a.indexOf(" "+n)>=0?1:(n.indexOf(a)===0&&a.length>=3&&n.slice(a.length).indexOf(" ")<0)?2:99;if(s<best)best=s});
   if(best<99)res.push({k:k,s:best,l:P.n.length})});
  res.sort(function(a,b){return a.s-b.s||a.l-b.l});
  var keys=res.map(function(x){return x.k});
  if(!keys.length)keys=fuzzy(n);
  return keys.slice(0,8)}
-function closeSug(){sugBox.hidden=true;SUG=[];fromSel.setAttribute("aria-expanded","false")}
+function fillSug(box,input,keys,sel,empty,onPick){
+ box.innerHTML=keys.map(function(k,i){return '<button type="button" role="option" data-k="'+k+'" class="'+(k==="gps"?'gps':'')+(i===sel?' on':'')+'">'+(k==="gps"?"Konumum":esc(PLACES[k].n))+'</button>'}).join("")+(empty?'<div class="cap" style="padding:8px 16px">Bulunamadı</div>':'');
+ Array.prototype.forEach.call(box.querySelectorAll("button"),function(b){
+  b.addEventListener("pointerdown",function(e){e.preventDefault()});
+  b.onclick=function(){onPick(b.getAttribute("data-k"))}});
+ box.hidden=false;input.setAttribute("aria-expanded","true")}
+function hideSug(box,input){box.hidden=true;input.setAttribute("aria-expanded","false")}
+function moveSug(box,n,i,d){i=(i+d+n)%n;Array.prototype.forEach.call(box.querySelectorAll("button"),function(b,j){b.classList.toggle("on",j===i)});return i}
+function closeSug(){hideSug(sugBox,fromSel);SUG=[]}
 function showSug(){var t=fromSel.value.trim(),keys=t?matchPlaces(t):["uni","sehirh","mesot","forum"].filter(function(k){return PLACES[k]});
  SUG=["gps"].concat(keys);SUGI=t&&keys.length?1:0;
- sugBox.innerHTML=SUG.map(function(k,i){return '<button type="button" role="option" data-k="'+k+'"'+(k==="gps"?' class="gps'+(i===SUGI?' on':'')+'"':(i===SUGI?' class="on"':''))+'>'+(k==="gps"?"Konumum":esc(PLACES[k].n))+'</button>'}).join("")+(t&&!keys.length?'<div class="cap" style="padding:8px 16px">Bulunamadı</div>':'');
- Array.prototype.forEach.call(sugBox.querySelectorAll("button"),function(b){
-  b.addEventListener("pointerdown",function(e){e.preventDefault()});
-  b.onclick=function(){pickFrom(b.getAttribute("data-k"))}});
- sugBox.hidden=false;fromSel.setAttribute("aria-expanded","true")}
+ fillSug(sugBox,fromSel,SUG,SUGI,t&&!keys.length,pickFrom)}
 function pickFrom(k){closeSug();if(k==="gps"){locate(true);return}if(k!==FROM){setFrom(k);resetResults()}else setFrom(k)}
 function commitFrom(){var t=fromSel.value.trim();
  if(!t){if(FROM!=="gps")pickFrom("gps");return}
@@ -34,11 +38,33 @@ function bindFrom(){
  fromSel.addEventListener("focus",function(){fromSel.select();showSug()});
  fromSel.addEventListener("input",function(){say("");showSug()});
  fromSel.addEventListener("keydown",function(e){
-  if(e.key==="ArrowDown"||e.key==="ArrowUp"){if(sugBox.hidden)showSug();e.preventDefault();SUGI=(SUGI+(e.key==="ArrowDown"?1:-1)+SUG.length)%SUG.length;
-   Array.prototype.forEach.call(sugBox.querySelectorAll("button"),function(b,i){b.classList.toggle("on",i===SUGI)})}
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){if(sugBox.hidden)showSug();e.preventDefault();SUGI=moveSug(sugBox,SUG.length,SUGI,e.key==="ArrowDown"?1:-1)}
   else if(e.key==="Enter"){e.preventDefault();if(!sugBox.hidden&&SUG.length&&(SUGI>0||!fromSel.value.trim()))pickFrom(SUG[SUGI]);else commitFrom();closeSug();fromSel.blur()}
   else if(e.key==="Escape"){closeSug();setFrom(FROM)}});
  fromSel.addEventListener("blur",function(){closeSug();commitFrom()})}
+var qBox=$("qlist"),QS=[],QI=-1;
+function prefixPlaces(t){var res=[];
+ Object.keys(PLACES).forEach(function(k){var P=PLACES[k],best=99;
+  [norm(P.n)].concat(P.a).forEach(function(a){var s=a.indexOf(t)===0?0:a.indexOf(" "+t)>=0?1:(t.indexOf(a)===0&&a.length>=3&&t.slice(a.length).indexOf(" ")<0)?2:99;if(s<best)best=s});
+  if(best<99)res.push({k:k,s:best,l:P.n.length})});
+ return res.sort(function(a,b){return a.s-b.s||a.l-b.l}).map(function(x){return x.k}).slice(0,6)}
+function tailMatch(text){var w=norm(text).split(" ").filter(Boolean);
+ if(!w.length||/(d|t)(a|e)n$/.test(w[w.length-1]))return null;
+ for(var n=Math.min(3,w.length);n>=1;n--){var tail=w.slice(-n).join(" ");if(tail.length<2)continue;
+  var keys=prefixPlaces(tail);if(keys.length)return{keys:keys,head:w.slice(0,w.length-n).join(" ")}}
+ return null}
+function closeQ(){hideSug(qBox,q);QS=[];QI=-1}
+function showQ(){var m=tailMatch(q.value);if(!m){closeQ();return}QS=m.keys;QI=-1;fillSug(qBox,q,QS,QI,false,pickQ)}
+function pickQ(k){var text=q.value,m=tailMatch(text);closeQ();
+ if(m&&m.head){var h=parse(m.head),o=h.from||h.to;if(o&&o!==k)setFrom(o)}
+ q.value=PLACES[k].n;run(wantsReturn(text)?"don":"git")}
+function bindQ(){
+ q.addEventListener("input",function(){say("");showQ()});
+ q.addEventListener("blur",closeQ);
+ q.addEventListener("keydown",function(e){
+  if((e.key==="ArrowDown"||e.key==="ArrowUp")&&QS.length){e.preventDefault();QI=moveSug(qBox,QS.length,QI<0&&e.key==="ArrowUp"?0:QI,e.key==="ArrowDown"?1:-1)}
+  else if(e.key==="Enter"){e.preventDefault();if(QI>=0&&QS[QI])pickQ(QS[QI]);else{closeQ();run("auto")}}
+  else if(e.key==="Escape")closeQ()})}
 function syncLoc(){var on=FROM==="gps";locBtn.classList.toggle("on",on);locBtn.setAttribute("aria-pressed",on?"true":"false")}
 function originPlace(){return FROM==="gps"?USERP:PLACES[FROM]}
 function sp(id){return STOPS[id].ll}
@@ -159,8 +185,7 @@ function bindEvents(){
  $("loc").onclick=function(){locate(true)};$("zl").onclick=function(){locate(true)};
  bindFrom();
  $("git").onclick=function(){run("git")};$("don").onclick=function(){run("don")};
- q.addEventListener("keydown",function(e){if(e.key==="Enter"){run("auto")}});
- q.addEventListener("input",function(){say("")});
+ bindQ();
  [["uni"],["sehirh"],["mesot"],["forum"]].forEach(function(c){var k=c[0];if(!PLACES[k])return;var b=document.createElement("button");b.textContent=k==="sehirh"?"Şehir Hastanesi":k==="forum"?"Forum Mersin":PLACES[k].n;b.onclick=function(){q.value=PLACES[k].n;run("git")};$("chips").appendChild(b)});
  var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
  $("mic").onclick=function(){say("");if(!SR){say("Bu tarayıcıda sesli komut desteklenmiyor.");return}

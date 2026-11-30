@@ -33,7 +33,8 @@
 
   <div class="field">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
-    <div class="col"><label for="q">Nereye</label><input id="q" type="text" autocomplete="off" placeholder="Yer adını yaz ya da söyle"></div>
+    <div class="col"><label for="q">Nereye</label><input id="q" type="text" autocomplete="off" placeholder="Yer adını yaz ya da söyle" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="qlist"></div>
+    <div id="qlist" class="sugg" role="listbox" aria-label="Hedef önerileri" hidden></div>
     <button id="mic" class="mic" aria-label="Sesle söyle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
   </div>
   <div id="msg" role="status" aria-live="polite"></div>
