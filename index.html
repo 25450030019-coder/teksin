@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nasıl Giderim Asistanı</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="margin:0">
+<div class="app">
+<header class="head"><h1>Nasıl Giderim</h1><span>Prototip<br>örnek veri</span></header>
+
+<div class="mapbox">
+  <div id="map"></div>
+  <div class="ctl">
+    <button id="zl" aria-label="Konumuma git"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+    <button id="zi" aria-label="Yakınlaştır"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button id="zo" aria-label="Uzaklaştır"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  </div>
+</div>
+
+<main class="sheet">
+  <button id="grip" class="gripzone" aria-label="Paneli yukarı çek ya da aşağı indir" aria-expanded="false"><i></i></button>
+
+  <div class="field">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3h2v18H5zM8 4h10l-2.5 4L18 12H8z"/></svg>
+    <div class="col"><label for="from">Nereden</label><select id="from"></select></div>
+    <button id="loc" class="mini on" aria-pressed="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></svg>Konumum</button>
+  </div>
+
+  <div class="field">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+    <div class="col"><label for="q">Nereye</label><input id="q" type="text" autocomplete="off" placeholder="Yer adını yaz ya da söyle"></div>
+    <button id="mic" class="mic" aria-label="Sesle söyle"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+  </div>
+  <div id="msg" role="status" aria-live="polite"></div>
+
+  <div class="two">
+    <button id="git" class="plum">Nasıl Giderim?</button>
+    <button id="don" class="plum">Nasıl Dönerim?</button>
+  </div>
+  <div class="chips" id="chips"><small>Hızlı seçim:</small></div>
+
+  <section id="out" aria-label="Sonuç" style="display:flex;flex-direction:column;gap:12px"></section>
+</main>
+</div>
+<script src="vendor/leaflet.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

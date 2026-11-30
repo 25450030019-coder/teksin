@@ -1,0 +1,319 @@
+{
+ "_not": "Koordinatlar YAKLAŞIK ve örnektir. ?debug adresiyle haritaya tıklayıp gerçek değerleri okuyun.",
+ "stops": {
+  "tasucu": {
+   "n": "TAŞUCU İSKELE",
+   "c": "52097",
+   "ll": [
+    36.319,
+    33.889
+   ]
+  },
+  "tasucu2": {
+   "n": "TAŞUCU ÇARŞI",
+   "c": "50080",
+   "ll": [
+    36.3212,
+    33.8868
+   ]
+  },
+  "kumkuyu": {
+   "n": "KUMKUYU",
+   "c": "50112",
+   "ll": [
+    36.44,
+    34.1
+   ]
+  },
+  "erdemli": {
+   "n": "ERDEMLİ PTT",
+   "c": "50131",
+   "ll": [
+    36.6049,
+    34.3092
+   ]
+  },
+  "cemcem": {
+   "n": "CEMCEM DURAĞI",
+   "c": "50105",
+   "ll": [
+    36.7,
+    34.46
+   ]
+  },
+  "mezitli": {
+   "n": "MEZİTLİ",
+   "c": "50147",
+   "ll": [
+    36.7587,
+    34.534
+   ]
+  },
+  "unihast": {
+   "n": "ÜNİVERSİTE HASTANESİ",
+   "c": "50163",
+   "ll": [
+    36.782,
+    34.533
+   ]
+  },
+  "akbelen": {
+   "n": "AKBELEN",
+   "c": "50178",
+   "ll": [
+    36.796,
+    34.575
+   ]
+  },
+  "mesot": {
+   "n": "MEŞOT",
+   "c": "50190",
+   "ll": [
+    36.812,
+    34.599
+   ]
+  },
+  "sehirh": {
+   "n": "ŞEHİR HASTANESİ",
+   "c": "50204",
+   "ll": [
+    36.824,
+    34.615
+   ]
+  },
+  "camlibel": {
+   "n": "ÇAMLIBEL",
+   "c": "50219",
+   "ll": [
+    36.85,
+    34.63
+   ]
+  }
+ },
+ "lines": {
+  "113": {
+   "label": "113 - MEŞOT - ÇAMLIBEL",
+   "s": [
+    "mesot",
+    "camlibel"
+   ]
+  },
+  "122": {
+   "label": "122 - ÇAMLIBEL - MEŞOT - ŞEHİR HASTANESİ",
+   "s": [
+    "camlibel",
+    "mesot",
+    "sehirh"
+   ]
+  },
+  "156": {
+   "label": "156 - KUMKUYU - MEŞOT",
+   "s": [
+    "kumkuyu",
+    "erdemli",
+    "cemcem",
+    "mezitli",
+    "akbelen",
+    "mesot"
+   ],
+   "idle": true
+  },
+  "170": {
+   "label": "170 - TAŞUCU - MEŞOT",
+   "s": [
+    "tasucu",
+    "kumkuyu",
+    "erdemli",
+    "cemcem",
+    "mezitli",
+    "unihast",
+    "mesot"
+   ]
+  },
+  "173": {
+   "label": "173 - TAŞUCU - MEZİTLİ - MEŞOT",
+   "s": [
+    "tasucu2",
+    "kumkuyu",
+    "erdemli",
+    "cemcem",
+    "mezitli",
+    "mesot"
+   ]
+  },
+  "177": {
+   "label": "177 - ERDEMLİ - ŞEHİR HASTANESİ",
+   "s": [
+    "erdemli",
+    "mezitli",
+    "unihast",
+    "akbelen",
+    "mesot",
+    "sehirh"
+   ]
+  },
+  "170-D": {
+   "label": "170-D - TAŞUCU - GMK - AKBELEN - MEŞOT",
+   "s": [
+    "tasucu",
+    "erdemli",
+    "cemcem",
+    "unihast",
+    "akbelen",
+    "mesot"
+   ]
+  },
+  "170-A": {
+   "label": "170-A - TAŞUCU - ERDEMLİ - MEŞOT",
+   "s": [
+    "tasucu",
+    "erdemli",
+    "mezitli",
+    "mesot"
+   ],
+   "idle": true
+  }
+ },
+ "places": {
+  "forum": {
+   "n": "Forum Mersin Alışveriş Merkezi",
+   "a": [
+    "forum mersin alisveris merkezi",
+    "forum mersin",
+    "forum"
+   ],
+   "st": "cemcem",
+   "w": 6,
+   "ll": [
+    36.702,
+    34.463
+   ]
+  },
+  "uni": {
+   "n": "Mersin Üniversitesi",
+   "a": [
+    "mersin universitesi",
+    "mersin uni",
+    "universite",
+    "uni",
+    "meu",
+    "ciftlikkoy"
+   ],
+   "st": "unihast",
+   "w": 5,
+   "ll": [
+    36.786,
+    34.53
+   ]
+  },
+  "sehirh": {
+   "n": "Mersin Şehir Hastanesi",
+   "a": [
+    "mersin sehir hastanesi",
+    "sehir hastanesi",
+    "sehir hast",
+    "hastane"
+   ],
+   "st": "sehirh",
+   "w": 2,
+   "ll": [
+    36.826,
+    34.617
+   ]
+  },
+  "mesot": {
+   "n": "MEŞOT (Otogar)",
+   "a": [
+    "mersin otogari",
+    "otogar",
+    "terminal",
+    "mesot"
+   ],
+   "st": "mesot",
+   "w": 3,
+   "ll": [
+    36.8135,
+    34.601
+   ]
+  },
+  "tasucu": {
+   "n": "Taşucu İskele",
+   "a": [
+    "tasucu iskele",
+    "tasucu"
+   ],
+   "st": "tasucu",
+   "w": 1,
+   "ll": [
+    36.3185,
+    33.8895
+   ]
+  },
+  "kumkuyu": {
+   "n": "Kumkuyu",
+   "a": [
+    "kumkuyu"
+   ],
+   "st": "kumkuyu",
+   "w": 3,
+   "ll": [
+    36.4405,
+    34.101
+   ]
+  },
+  "erdemli": {
+   "n": "Erdemli",
+   "a": [
+    "erdemli ptt",
+    "erdemli"
+   ],
+   "st": "erdemli",
+   "w": 4,
+   "ll": [
+    36.606,
+    34.31
+   ]
+  },
+  "mezitli": {
+   "n": "Mezitli",
+   "a": [
+    "mezitli"
+   ],
+   "st": "mezitli",
+   "w": 4,
+   "ll": [
+    36.7595,
+    34.535
+   ]
+  },
+  "camlibel": {
+   "n": "Çamlıbel",
+   "a": [
+    "camlibel"
+   ],
+   "st": "camlibel",
+   "w": 5,
+   "ll": [
+    36.851,
+    34.631
+   ]
+  }
+ },
+ "demoUser": {
+  "name": "Konumum",
+  "ll": [
+   36.318,
+   33.888
+  ],
+  "stops": [
+   [
+    "tasucu",
+    4
+   ],
+   [
+    "tasucu2",
+    2
+   ]
+  ]
+ }
+}
